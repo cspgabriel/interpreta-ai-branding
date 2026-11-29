@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <rect width="800" height="200" fill="#F4F4EF"/>
+  <path d="M30 60 Q30 30 60 30 L140 30 Q170 30 170 60 L170 120 Q170 150 140 150 L100 150 L70 178 L74 150 L60 150 Q30 150 30 120 Z" fill="#C8FF3E"/>
+  <circle cx="72" cy="90" r="9" fill="#121212"/>
+  <circle cx="100" cy="90" r="9" fill="#121212"/>
+  <circle cx="128" cy="90" r="9" fill="#121212"/>
+  <text x="200" y="128" font-family="Bricolage Grotesque, DM Sans, Arial, sans-serif" font-weight="800" font-size="88" fill="#121212">interpreta<tspan fill="#6C4CFF">.ai</tspan></text>
+</svg>
