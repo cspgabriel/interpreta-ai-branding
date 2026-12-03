@@ -13,14 +13,14 @@ Escreva em português brasileiro, com frases curtas e verbos cotidianos. O tom �
 ## Direção visual
 
 - Escreva o nome da marca como **interpreta.ai**.
-- Use o balão circular verde-lima com três pontos grafite. Em fundo claro, use o nome em grafite e o sufixo em azul. Em fundo escuro, use o nome em branco suave e o sufixo em verde-lima.
-- Paleta de referência para os arquivos de marca. Grafite `#111418`, azul-cobalto `#3B5BDB`, verde-lima `#D4F65A` e branco suave `#E9ECE4`.
-- O [manual](interpreta-ai-manual-de-marca.pdf) usa Inter Bold em títulos e Inter Regular em textos. Para o logotipo, use o arquivo pronto, com as letras em curvas.
+- Use o balão circular verde-lima com três pontos grafite. Em fundo claro, use o nome em grafite e o sufixo em violeta, com o balão de contorno grafite. Em fundo escuro, use o nome em branco-quente e o sufixo em violeta.
+- Paleta v2, detalhada no [guia visual v2](guia-visual-v2.md): grafite `#121212`, lima `#C8FF3E`, violeta `#6C4CFF`, branco-quente `#F4F4EF`. Lima só sobre grafite ou em blocos grandes. Violeta só no sufixo e em detalhes pequenos. Não usar rosa.
+- Tipografia v2: **Bricolage Grotesque** ExtraBold nos títulos e **DM Sans** no texto. Para o logotipo, use o arquivo pronto, com as letras em curvas.
 - Use a assinatura horizontal para cabeçalhos e peças de marca. Use o símbolo isolado no ícone da aba e no perfil de rede social.
 
 ## Lina
 
-Lina é a assistente virtual da marca. O nome vem de “entrelinhas”. Ela orienta a pessoa no uso do produto, explica o relatório e sugere perguntas para esclarecer o que ficou em aberto. Tem cerca de 29 anos na representação visual, cabelo curto e liso, óculos verde-lima e jaqueta azul-cobalto.
+Lina é a assistente virtual da marca. O nome vem de “entrelinhas”. Ela orienta a pessoa no uso do produto, explica o relatório e sugere perguntas para esclarecer o que ficou em aberto. Tem cerca de 29 anos na representação visual, cabelo curto e liso e óculos verde-lima. A cor da jaqueta será definida na nova ilustração, dentro da paleta v2.
 
 Apresentação de exemplo. “Oi, eu sou a Lina, assistente virtual da interpreta.ai. Quer ajuda pra entender o relatório?”
 
@@ -31,4 +31,4 @@ Apresentação de exemplo. “Oi, eu sou a Lina, assistente virtual da interpret
 - **Atendimento** com Lina no chat do site e em materiais de WhatsApp. As peças do manual são exemplos de como a identidade pode aparecer nesses canais.
 - **Impressão** com a versão monocromática quando houver apenas uma cor e com prova gráfica para ajustar as cores ao suporte.
 
-A [referência de identidade com balão redondo](../referencias/identidade-balao-redondo.png) orienta a versão atual.
+A versão atual segue o [guia visual v2](guia-visual-v2.md). A [referência com balão redondo](../referencias/identidade-balao-redondo.png) registra a etapa anterior.
